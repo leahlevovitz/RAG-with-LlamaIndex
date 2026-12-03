@@ -50,9 +50,5 @@ python ui/chat_app.py           # open http://127.0.0.1:7860
 - *"List all the UI rules"* → structured lookup
 - *"What technical decisions were made?"* → structured lookup
 
-## 💡 What I learned
-- Vector search answers "how does X work" well, but it can't guarantee a complete list. For "list all" questions a structured lookup is the right tool, and the router picks between them.
-- Multilingual embeddings (`embed-multilingual-v3.0`) were needed for the Hebrew documents to retrieve correctly.
-
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
